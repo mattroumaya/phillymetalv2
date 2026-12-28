@@ -9,6 +9,7 @@ import ErrorPage from "./components/ErrorPage/ErrorPage";
 import Header from "./components/Header/Header";
 import Newsletter from "../src/components/Newsletter/Newsletter";
 import "./index.css";
+import "./flood-watch";
 
 loadUmami();
 
